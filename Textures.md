@@ -36,7 +36,7 @@ Defines all the metadata needed to retrieve a texture within the texture pack (*
 | -----: | -------------- | -------------------------------------------------------- |
 | uint16 | Width          | Width of the texture                                     |
 | uint16 | Height         | Height of the texture                                    |
-| uint32 | Palette offset | Offset in the palette file (see [Palettes](palettes.md)) |
+| uint32 | Palette offset | Offset in the palette file (see [Palettes](./Palettes)) |
 | uint32 | ?              | Unknown                                                  |
 |  uint8 |                | Texture flags (see [Texture flags](#texture-flags))      |
 
