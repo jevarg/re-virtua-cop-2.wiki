@@ -1,5 +1,3 @@
-# VCop2 RE Wiki
-
 WIP
 
 ## Used tools
