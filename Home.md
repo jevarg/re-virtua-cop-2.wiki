@@ -1,8 +1,6 @@
 # VCop2 RE Wiki
 
-- [Used tools](#used-tools)
-- [Assets data structure](#assets-data-structure)
-- [Accessing textures](#accessing-textures)
+WIP
 
 ## Used tools
 
