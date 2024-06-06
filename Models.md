@@ -104,3 +104,16 @@ As we know from the [face materials data structure](#faces-materials), we can re
 `TextureID` will be the one referring to the texture (ofc), BUT, it always seems to be offsetted by the `Offset` value in the [texture pack data structure](https://github.com/jevarg/re-virtua-cop-2/wiki/Textures#texture-pack) defined in the game's executable.
 
 `TexturePackID` refers to the `Type` of the [texture pack data](https://github.com/jevarg/re-virtua-cop-2/wiki/Textures#texture-pack-type).
+
+So, putting everything together with some pseudo code:
+```c
+// Current model pack file is P_SEL.BIN
+uint8_t textureIdOffset = 0x40; // "Offset" field of texture pack definition
+uint8_t textureId = 0x6A - textureIdOffset; // Subtracting the offset, resulting in 0x2A
+uint8_t texturePackId = 0x06; // As seen in Textures#texture-pack-type, it means T_SELECT.BIN
+```
+
+We finally get the texture with id `0x2A`:
+
+![image](https://github.com/jevarg/re-virtua-cop-2/assets/2744572/50f8ab7a-97a4-42fd-81e6-abc1d4810007)
+
