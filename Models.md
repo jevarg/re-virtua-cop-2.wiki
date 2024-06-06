@@ -80,9 +80,22 @@ Bitfield defining how materials should be rendered
 
 In the **model packs** definitions, textures are referenced using a `type` and an `id`. The `type` seems to be depending on the model file refering to it.
 
-
 Let's take an example within the `P_SEL.BIN`, it contains models of the stage selection screen:
 ![image](https://github.com/jevarg/re-virtua-cop-2/assets/2744572/e26eed95-9f77-44e7-b59c-3ab9c6bdb880)
 
-Each "card" here is an actual 3D model with textures mapped onto it. ([see in explorer](https://jevarg.github.io/re-virtua-cop-2/#/Model/P_SEL.BIN))
+Each stage "card" here is an actual 3D model with textures mapped onto it. ([see in the explorer](https://jevarg.github.io/re-virtua-cop-2/#/Model/P_SEL.BIN)).
 
+We will concentrate on the Beginner stage card here. It is the first model defined in the file at `0x00`. The texture with the car image is referenced by the material **#3**.
+
+To find that, we go first to the model definition at `0x00` in order to get the materials offset in the file:
+
+![image](https://github.com/jevarg/re-virtua-cop-2/assets/2744572/295058f3-69dd-48b0-87bd-3677593004d2)
+
+Now that we know the material offset (`0x00000448`), we can read the material **#3** (highlighted here):
+![image](https://github.com/jevarg/re-virtua-cop-2/assets/2744572/6967c954-3c95-458e-a67a-4371b8280be5)
+
+As we know from the [face materials data structure](#faces-materials), we can read these values:
+| Name          | Value  |
+| ------------- | ------ |
+| TextureID     | `0x6A` |
+| TexturePackID | `0x06` |
