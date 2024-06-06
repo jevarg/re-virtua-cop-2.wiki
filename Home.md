@@ -10,8 +10,8 @@ Here is the list of tools I will be referring to:
 
 ## Assets data structure
 
-| Asset Type     | Asset file name | More info                             |
-| -------------- | --------------- | ------------------------------------- |
-| Models         | `P_*.BIN`       | See [Models](doc/models.md)           |
-| Texture        | `T_*.BIN`       | See [Textures](doc/textures.md)       |
-| Color palettes | `L_*.BIN`       | See [Color palettes](doc/palettes.md) |
+| Asset Type     | Asset file name | More info                        |
+| -------------- | --------------- | -------------------------------- |
+| Models         | `P_*.BIN`       | See [Models](./Models)           |
+| Texture        | `T_*.BIN`       | See [Textures](./Textures)       |
+| Color palettes | `L_*.BIN`       | See [Color palettes](./Palettes) |
