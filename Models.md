@@ -99,3 +99,8 @@ As we know from the [face materials data structure](#faces-materials), we can re
 | ------------- | ------ |
 | TextureID     | `0x6A` |
 | TexturePackID | `0x06` |
+
+
+`TextureID` will be the one referring to the texture (ofc), BUT, it always seems to be offsetted by the `Offset` value in the [texture pack data structure](https://github.com/jevarg/re-virtua-cop-2/wiki/Textures#texture-pack) defined in the game's executable.
+
+`TexturePackID` refers to the `Type` of the [texture pack data](https://github.com/jevarg/re-virtua-cop-2/wiki/Textures#texture-pack-type).
