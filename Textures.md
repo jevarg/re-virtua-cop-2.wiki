@@ -25,10 +25,19 @@ Each texture pack is defined like so:
 | uint32 | Palette file name ptr | Offset to char[16] of the palette file name (e.g. `P_COMMON.BIN`)                            |
 | uint32 | Textures metadata ptr | Offset to the start of all the textures metadata (see [Texture Metadata](#texture-metadata)) |
 |  uint8 | Offset                | Offset to add to texture id (see [Accessing textures](#accessing-textures))                  |
-|  uint8 | Type                  | Texture Pack type (see [Accessing textures](#accessing-textures))                            |
+|  uint8 | Type                  | Texture Pack type (see [Texture Pack Type](#texture-pack-type))                            |
 | uint16 | -                     | Padding                                                                                      |
-| uint32 | Count ptr             | Offset to a uint32 representing the number of tetxures in the current pack                   |
+| uint32 | Count ptr             | Offset to a uint32 representing the number of textures in the current pack                   |
 | uint32 | ?                     |                                                                                              |
+
+### Texture Pack Type
+There seem to be 3 different texture types available. Each texture type represents **256** possible textures (texture IDs are defined as uint8_t).
+| Type range | Description                                                                               |
+| ---------- | ----------------------------------------------------------------------------------------- |
+| `[0, 5]`   | Common textures file: T_COMMON.BIN                                                        |
+| `6`        | Matching model pack: P_FANG.BIN -> T_FANG.BIN (this also includes the P_STG*C.BIN)        |
+| `[7, 8]`   | Used in stage models files: P_STG20.BIN -> T_STG20.BIN (**DOES NOT** include P_STG*C.BIN) |
+
 
 ## Texture Metadata
 Defines all the metadata needed to retrieve a texture within the texture pack (**.BIN** file)
