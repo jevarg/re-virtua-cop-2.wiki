@@ -36,7 +36,7 @@ There seem to be 3 different texture types available. Each texture type represen
 | ---------- | ----------------------------------------------------------------------------------------- |
 | `[0, 5]`   | Common textures file: T_COMMON.BIN                                                        |
 | `6`        | Matching model pack. e.g. P_FANG.BIN -> T_FANG.BIN (this also includes the P_STG*C.BIN)        |
-| `[7, 8]`   | Used in stage models. e.g. files: P_STG20.BIN -> T_STG20.BIN (**DOES NOT** include P_STG*C.BIN) |
+| `[7, 8]`   | Used in stage models files. e.g. P_STG20.BIN -> T_STG20.BIN (**DOES NOT** include P_STG*C.BIN) |
 
 
 ## Texture Metadata
