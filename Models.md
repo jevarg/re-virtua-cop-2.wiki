@@ -78,7 +78,7 @@ Bitfield defining how materials should be rendered
 
 ## Accessing textures
 
-In the **model packs** definitions, textures are referenced using a `type` and an `id`. The `type` seems to be depending on the model file refering to it.
+In the **model packs** definitions, textures are referenced using a `type` and an `id`. The `type` seems to be depending on the model file referring to it.
 
 Let's take an example within the `P_SEL.BIN`, it contains models of the stage selection screen:
 ![image](https://github.com/jevarg/re-virtua-cop-2/assets/2744572/e26eed95-9f77-44e7-b59c-3ab9c6bdb880)
