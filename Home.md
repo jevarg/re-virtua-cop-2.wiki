@@ -1,5 +1,7 @@
 WIP
 
+> :information_source: All paths will be relative to the game root folder, where its executable is located.
+
 ## Used tools
 
 Here is the list of tools I will be referring to:
